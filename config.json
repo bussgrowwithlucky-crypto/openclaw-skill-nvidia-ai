@@ -1,0 +1,9 @@
+{
+  "name": "nvidia-ai",
+  "version": "1.0.0",
+  "description": "Use NVIDIA API for AI models (Kimi, etc.)",
+  "settings": {
+    "enabled": true,
+    "debug": false
+  }
+}
